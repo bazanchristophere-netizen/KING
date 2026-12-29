@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Contact - Salon de coiffure</title>
+<link rel="stylesheet" href="Style.CSS">
+</head>
+<body>
+  <header>
+    <div class="logo-nom">
+        <img src="logo.png" alt="Logo Barber King">
+        <div>
+            <p class="nom-salon">BARBER KING</p>
+            <p class="slogan">Salon de coiffure pour hommes</p>
+        </div>
+    </div>
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="tarifs.html">Tarifs</a>
+        <a href="contact.html" class="actif">Contact</a>
+    </nav>
+</header>
+
+<main class="page-contact">
+    <h1 class="grand-titre">CONTACTEZ-<span>NOUS</span></h1>
+    <p class="intro">Une question, une réservation ou un conseil ? Écrivez-nous, nous vous répondons rapidement.</p>
+
+    <div class="carte-contact">
+        <div class="coordonnees">
+            <h2>Nos coordonnées</h2>
+            <p><span class="icone">📍</span> <strong>Adresse</strong><br>Talangaï, Brazzaville</p>
+            <p><span class="icone">📞</span> <strong>Téléphone</strong><br>+242 067788511</p>
+            <p><span class="icone">✉️</span> <strong>Email</strong><br>contact@barberking.cg</p>
+            <p><span class="icone">🕘</span> <strong>Horaires</strong><br>Lundi au samedi : 09h00 - 19h00<br>Dimanche : Fermé</p>
+        </div>
+
+        <form class="formulaire">
+            <h2>Écrivez-nous</h2>
+            <label>Nom</label>
+            <input type="text" placeholder="Votre nom complet">
+            <label>Téléphone</label>
+            <input type="tel" placeholder="Ex : +242 067788511">
+            <label>Service souhaité</label>
+            <select>
+                <option>Choisir un service</option>
+                <option>Coupe homme</option>
+                <option>Barbe</option>
+                <option>Coupe + barbe</option>
+            </select>
+            <label>Date</label>
+            <input type="date">
+            <label>Message</label>
+            <textarea rows="4" placeholder="Votre message..."></textarea>
+            <button type="submit">Envoyer</button>
+        </form>
+    </div>
+</main>
+</body>
+</html>
